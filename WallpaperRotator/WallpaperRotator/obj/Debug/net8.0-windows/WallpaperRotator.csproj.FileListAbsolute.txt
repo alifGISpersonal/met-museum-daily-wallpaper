@@ -1,0 +1,16 @@
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\bin\Debug\net8.0-windows\WallpaperRotator.exe
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\bin\Debug\net8.0-windows\WallpaperRotator.dll
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\WallpaperRotator.Form1.resources
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\WallpaperRotator.csproj.GenerateResource.cache
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\WallpaperRotator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\WallpaperRotator.AssemblyInfoInputs.cache
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\WallpaperRotator.AssemblyInfo.cs
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\WallpaperRotator.csproj.CoreCompileInputs.cache
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\WallpaperRotator.dll
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\refint\WallpaperRotator.dll
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\WallpaperRotator.pdb
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\bin\Debug\net8.0-windows\WallpaperRotator.deps.json
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\bin\Debug\net8.0-windows\WallpaperRotator.runtimeconfig.json
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\bin\Debug\net8.0-windows\WallpaperRotator.pdb
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\WallpaperRotator.genruntimeconfig.cache
+C:\Users\ashaikh\source\repos\WallpaperRotator\WallpaperRotator\obj\Debug\net8.0-windows\ref\WallpaperRotator.dll
